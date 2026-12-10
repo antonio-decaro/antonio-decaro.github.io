@@ -1,0 +1,21 @@
+{% assign r = include.repo %}
+{% assign parts = r.repo | split: '/' %}
+<div class="col mb-4">
+  <a href="https://github.com/{{ r.repo }}" class="text-decoration-none">
+    <div class="card h-100 hoverable">
+      <div class="repo-card-img d-flex align-items-center justify-content-center p-3">
+        {% if r.logo_light %}
+          <img class="only-light" src="{{ r.logo_light }}" alt="{{ parts[1] }} logo" loading="lazy">
+          <img class="only-dark" src="{{ r.logo_dark | default: r.logo_light }}" alt="{{ parts[1] }} logo" loading="lazy">
+        {% else %}
+          <i class="fa-brands fa-github fa-6x" aria-hidden="true"></i>
+        {% endif %}
+      </div>
+      <div class="card-body">
+        <h2 class="card-title">{{ parts[1] }}</h2>
+        <p class="card-text">{{ r.description }}</p>
+        <p class="card-text"><i class="fa-brands fa-github"></i> {{ r.repo }}</p>
+      </div>
+    </div>
+  </a>
+</div>
