@@ -1,11 +1,20 @@
-github_users:
-  - antonio-decaro
-
-repo_description_lines_max: 3
-
+# Repositories shown on /repositories/.
+# logo_light / logo_dark: images taken from each repo on GitHub (light and dark theme variants).
+# Repos without a logo of their own use the GitHub avatar of their organization, or a GitHub icon.
 github_repos:
-  - antonio-decaro/SIGMo
-  - antonio-decaro/SYgraph
-  - antonio-decaro/hypergraph-gpu-label-propagation
-  - unisa-hpc/SYnergy
-  - unisa-hpc/sycl-bench
+  - repo: antonio-decaro/SIGMo
+    description: High-throughput batched subgraph isomorphism on GPUs for molecular matching.
+    logo_light: https://raw.githubusercontent.com/antonio-decaro/SIGMo/main/docs/sigmo-light.png
+    logo_dark: https://raw.githubusercontent.com/antonio-decaro/SIGMo/main/docs/sigmo-dark.png
+  - repo: antonio-decaro/SYgraph
+    description: A portable header-only library for graph analytics on heterogeneous GPUs.
+    logo_light: https://raw.githubusercontent.com/antonio-decaro/SYgraph/main/docs/images/sygraph-logo-light.png
+    logo_dark: https://raw.githubusercontent.com/antonio-decaro/SYgraph/main/docs/images/sygraph-logo-dark.png
+  - repo: antonio-decaro/hypergraph-gpu-label-propagation
+    description: Label propagation for hypergraphs on GPUs with OpenMP, SYCL and Kokkos.
+  - repo: unisa-hpc/SYnergy
+    logo_light: https://github.com/unisa-hpc.png?size=300
+    description: Energy measurement and frequency scaling for SYCL applications.
+  - repo: unisa-hpc/sycl-bench
+    logo_light: https://github.com/unisa-hpc.png?size=300
+    description: SYCL benchmark suite.
