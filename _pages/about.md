@@ -2,7 +2,7 @@
 layout: about
 title: About Me
 permalink: /
-subtitle: PhD Student in HPC, <a href='https://www.unisa.it'>University of Salerno</a>.
+subtitle: PhD Candidate in HPC, <a href='https://www.unisa.it'>University of Salerno</a>.
 
 profile:
   align: right
