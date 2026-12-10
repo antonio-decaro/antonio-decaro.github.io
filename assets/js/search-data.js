@@ -18,10 +18,24 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "Projects",
-          description: "A collection of all the projects I&#39;ve worked to.",
+          description: "A collection of all the projects I&#39;ve worked on.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
+          },
+        },{id: "nav-repositories",
+          title: "Repositories",
+          description: "Open-source software I develop or contribute to.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/repositories/";
+          },
+        },{id: "nav-talks",
+          title: "Talks",
+          description: "Slides from conference presentations.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/talks/";
           },
         },{id: "nav-cv",
           title: "CV",
@@ -30,18 +44,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-a-post-with-math",
-      
-        title: "a post with math",
-      
-      description: "an example of a blog post with some math",
-      section: "Posts",
-      handler: () => {
-        
-          window.location.href = "/sample-posts/2015/10/20/math.html";
-        
-      },
-    },{id: "news-i-m-happy-to-announce-that-our-paper-phase-based-frequency-scaling-for-energy-efficient-heterogeneous-computing-got-accepted-in-the-proceedings-of-ipdps-25-sparkles-smile",
+        },{id: "news-i-m-happy-to-announce-that-our-paper-phase-based-frequency-scaling-for-energy-efficient-heterogeneous-computing-got-accepted-in-the-proceedings-of-ipdps-25-sparkles-smile",
           title: 'I’m happy to announce that our paper “Phase-based Frequency Scaling for Energy-efficient Heterogeneous...',
           description: "",
           section: "News",},{id: "news-i-m-thrilled-to-share-that-our-paper-sygraph-a-portable-heterogeneous-graph-analytics-framework-for-gpus-has-been-accepted-to-icpp-2025-the-54th-international-conference-on-parallel-processing-this-work-presents-sygraph-a-high-performance-portable-framework-designed-to-efficiently-execute-graph-analytics-on-heterogeneous-architectures-using-sycl-it-aims-to-address-key-challenges-in-leveraging-gpus-for-large-scale-graph-workloads-offering-both-performance-and-portability-across-platforms-if-you-are-interested-in-it-and-want-to-have-some-spoiler-about-the-project-make-sure-to-check-the-github-repository-stay-tuned-for-more-updates-as-we-head-to-icpp-2025",
@@ -60,10 +63,22 @@ ninja.data = [{
               window.location.href = "/projects/SIGMo/";
             },},{id: "projects-sygraph",
           title: 'SYgraph',
-          description: "A library for Graph Analytics tasks on Heterogeneous GPUs",
+          description: "A portable library for graph analytics on heterogeneous GPUs",
           section: "Projects",handler: () => {
               window.location.href = "/projects/SYgraph/";
+            },},{id: "projects-hypergraph-label-propagation",
+          title: 'Hypergraph Label Propagation',
+          description: "Community detection on hypergraphs with portable GPU programming models",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/hypergraph_lp/";
             },},{
+        id: 'social-dblp',
+        title: 'DBLP',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://dblp.org/pid/411/5448.html", "_blank");
+        },
+      },{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
@@ -97,6 +112,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://scholar.google.com/citations?user=A0SLePQAAAAJ", "_blank");
+        },
+      },{
+        id: 'social-semanticscholar',
+        title: 'Semantic Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.semanticscholar.org/author/2544532157", "_blank");
         },
       },{
       id: 'light-theme',
