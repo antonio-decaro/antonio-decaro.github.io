@@ -4,5 +4,8 @@ github_users:
 repo_description_lines_max: 3
 
 github_repos:
+  - antonio-decaro/SIGMo
+  - antonio-decaro/SYgraph
+  - antonio-decaro/hypergraph-gpu-label-propagation
   - unisa-hpc/SYnergy
   - unisa-hpc/sycl-bench

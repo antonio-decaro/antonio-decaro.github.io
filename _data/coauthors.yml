@@ -1,7 +1,24 @@
-"lorenzo":
-  - firstname: ["Lorenzo", "L.", "L. Carpentieri", "Lorenzo Carpentieri"]
-    url: https://en.wikipedia.org/wiki/Edwin_Plimpton_Adams
+# Keys are the co-author's last name in lowercase; links point to their DBLP profiles.
+"carpentieri":
+  - firstname: ["Lorenzo", "L."]
+    url: https://dblp.org/pid/344/3586.html
 
-"biagio":
-  - firstname: ["Biagio", "B. Cosenza", "Biagio Cosenza"]
-    url: https://en.wikipedia.org/wiki/Boris_Podolsky
+"cordasco":
+  - firstname: ["Gennaro", "G."]
+    url: https://dblp.org/pid/26/4019.html
+
+"cosenza":
+  - firstname: ["Biagio", "B."]
+    url: https://dblp.org/pid/07/527.html
+
+"fan":
+  - firstname: ["Kaijie", "K."]
+    url: https://dblp.org/pid/245/6251.html
+
+"ficarelli":
+  - firstname: ["Federico", "F."]
+    url: https://dblp.org/pid/37/7061.html
+
+"salimi beni":
+  - firstname: ["Majid", "M."]
+    url: https://dblp.org/pid/285/6169.html

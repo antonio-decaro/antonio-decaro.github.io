@@ -2,9 +2,9 @@
 layout: page
 permalink: /repositories/
 title: Repositories
-description: Here is some of the repositories I've been working on.
+description: Open-source software I develop or contribute to.
 nav: true
-nav_order: 6
+nav_order: 4
 ---
 
 {% if site.data.repositories.github_users %}

@@ -2,10 +2,9 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: A collection of all the projects I've worked to.
+description: A collection of all the projects I've worked on.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
 horizontal: false
 ---
 
