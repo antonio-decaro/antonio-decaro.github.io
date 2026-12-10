@@ -3,7 +3,7 @@ layout: page
 permalink: /teaching/
 title: Teaching
 description: Materials for courses and thesis projects for students.
-nav: true
+nav: false
 nav_order: 4
 ---
 
