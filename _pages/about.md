@@ -2,7 +2,7 @@
 layout: about
 title: About Me
 permalink: /
-subtitle: PhD Student in HPC, <a href='https://www.unisa.it'>University of Salerno</a>.
+subtitle: PhD Candidate in HPC, <a href='https://www.unisa.it'>University of Salerno</a>.
 
 profile:
   align: right
@@ -15,12 +15,8 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-My academic journey began in Salerno, Italy, where I completed my Bachelor’s degree in Computer Science. I then pursued a Master’s degree focused on Cloud Computing, which included an Erasmus experience in Sweden where I wrote my Thesis. Currently, I’m back in Salerno pursuing a PhD under the guidance of Biagio Cosenza <a href="https://orcid.org/0000-0002-8869-6705"><img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="16" height="16"/></a>, continuing my passion for computer science and research.
+I'm a PhD candidate in Computer Science at the University of Salerno, where I work in the HPC group led by [Biagio Cosenza](https://orcid.org/0000-0002-8869-6705).
 
-I specialize in Graph Analytics on GPUs, exploring the synergy between heterogeneity and efficiency through the SYCL programming model. My research extends into frequency scaling on GPUs, aiming to push the boundaries of high-performance computing.
+My research is about making **graph analytics fast and portable across GPUs from different vendors**. I build frameworks in SYCL that run on NVIDIA, AMD and Intel hardware without rewriting the code for each platform: [SYgraph](/projects/SYgraph/) for general graph analytics (ICPP 2025) and [SIGMo](/projects/SIGMo/) for high-throughput molecular matching in drug discovery (SC 2025). I also work on **energy-efficient computing**, using GPU frequency scaling to save energy without giving up performance (IPDPS 2025). Our work on portable hypergraph community detection received the Best Paper Award at PDP 2026.
 
-<!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
-
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
+Before the PhD, I completed my Bachelor's degree in Computer Science in Salerno and a Master's degree in Cloud Computing, writing my thesis during an Erasmus at the University of Skövde in Sweden.

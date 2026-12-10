@@ -5,7 +5,7 @@
     Development of a Python application that interfaces with a SYCL-based computational backend to accelerate molecular matching tasks. 
     The project involves using Python tools for heterogeneous computing (<code>dpctl</code>) to connect high-level workflows with optimized low-level kernels.
   supervisors:
-    - "Dr. Antonio De Caro"
+    - "Antonio De Caro"
     - "Prof. Biagio Cosenza"
 
 - title: "Accelerating Graph Algorithms on GPUs"
@@ -14,7 +14,7 @@
   short_description: >
     Implementation and benchmarking of graph algorithms on GPUs by using SYgraph, a framework for parallel graph applications.
   supervisors:
-    - "Dr. Antonio De Caro"
+    - "Antonio De Caro"
     - "Prof. Biagio Cosenza"
 
 - title: "Performance evaluation of Python Data-Parallel Control Library"
@@ -25,5 +25,5 @@
     It benchmarks its data-parallel execution model, analyzes overheads, and compares results with low-level frameworks 
     to assess its suitability for high-performance and heterogeneous computing environments.
   supervisors:
-    - "Dr. Antonio De Caro"
+    - "Antonio De Caro"
     - "Prof. Biagio Cosenza"
